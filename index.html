@@ -55,7 +55,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6
 <div class='pink'>
 <header class='band slim'><div class='wrap top'>
 <a class='brand serif' href='#'><img src='img/sign-mark.webp' width='37' height='40' alt=''>Femmes Berbères</a>
-<nav class='nav' aria-label='Sections'><a href='#mission'>Notre mission</a><a href='#avancement'>Où on en est</a><a href='#rejoindre'>Nous rejoindre</a><a href='#aide'>Besoin d'aide</a></nav>
+<nav class="nav" aria-label="Sections"><a href="#mission">Notre mission</a><a href="#avancement">Où on en est</a><a href="#bureau">Le bureau</a><a href="#rejoindre">Nous rejoindre</a><a href="#aide">Besoin d'aide</a></nav>
 </div></header>
 
 <style>
@@ -165,6 +165,96 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6
 </div></section>
 
 <style>
+.bureau{background:var(--peach);border-block:1px solid var(--line)}
+.bureau-intro{max-width:760px;margin-inline:auto;text-align:center}
+.bureau-intro h2{font-size:clamp(40px,4.8vw,60px)}
+.bureau-intro p{margin:18px 0 0;color:var(--soft)}
+.bureau-grid{list-style:none;padding:0;margin:34px 0 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:18px}
+.bureau-card{flex:1 1 190px;max-width:240px;overflow:hidden;background:var(--field);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 30px -22px rgba(58,21,48,.45)}
+.bureau-portrait{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--blush);border-bottom:1px solid var(--line)}
+.bureau-portrait>img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.bureau-portrait--lamia>img{object-position:50% 28%}
+.bureau-portrait--anissa>img{object-position:50% 0}
+/* Recadrage d’affichage de l’original, sans modifier la photographie. */
+.bureau-portrait--samira>img{position:absolute;top:-31.05%;left:0;width:100%;height:auto;max-width:none}
+.bureau-portrait--initiales{display:grid;place-items:center;background:linear-gradient(145deg,var(--blush),var(--peach));color:var(--berry)}
+.bureau-portrait--initiales span{display:grid;place-items:center;width:108px;aspect-ratio:1;border:1px solid var(--stitch);border-radius:50%;font-family:'Cormorant Garamond',Garamond,'Palatino Linotype',Palatino,Georgia,serif;font-size:42px;font-weight:600;letter-spacing:.04em}
+.bureau-content{padding:21px 18px 23px}
+.bureau-name{font-size:clamp(25px,2.2vw,29px);line-height:1.08;overflow-wrap:anywhere}
+.bureau-profession{margin:9px 0 0;font-size:13px;line-height:1.5;color:var(--soft)}
+.bureau-role{margin:16px 0 0;font-size:14px;line-height:1.5;font-weight:700;color:var(--berry)}
+.bureau-mission{margin:12px 0 0;font-size:14px;line-height:1.65;color:var(--soft)}
+.bureau-invitation{margin:28px 0 0;text-align:center;color:var(--soft)}
+.bureau-invitation a{color:var(--berry);font-weight:700;text-underline-offset:.2em}
+@media(max-width:520px){.bureau-grid{gap:22px}.bureau-card{flex-basis:100%;max-width:360px}.bureau-content{padding:23px}.bureau-name{font-size:30px}.bureau-profession,.bureau-role,.bureau-mission{font-size:15px}}
+
+.bureau-portrait--initiales span{border:0}.bureau-portrait--initiales svg{width:100%;height:auto}
+@media(max-width:520px){.bureau-portrait--initiales{aspect-ratio:3/1}.bureau-portrait--initiales span{width:72px;font-size:30px}}
+</style>
+<section class="band bureau" id="bureau" aria-labelledby="t-bureau">
+  <div class="wrap">
+    <div class="bureau-intro">
+      <h2 id="t-bureau">Le bureau</h2>
+      <p>Cinq bénévoles réunies pour accueillir, accompagner les projets et faire vivre la transmission.</p>
+    </div>
+    <ul class="bureau-grid">
+      <li class="bureau-card">
+        <div class="bureau-portrait bureau-portrait--lamia">
+          <img src="img/portrait-560.webp" width="560" height="560" alt="Portrait de Lamia Brechet Ighil" loading="lazy" decoding="async">
+        </div>
+        <div class="bureau-content">
+          <h3 class="bureau-name">Lamia Brechet Ighil</h3>
+          <p class="bureau-profession">Auto-entrepreneure et enseignante</p>
+          <p class="bureau-role">Présidente</p>
+          <p class="bureau-mission">Elle coordonne le bureau, représente l’association et veille à la mise en œuvre des décisions.</p>
+        </div>
+      </li>
+      <li class="bureau-card">
+        <div class="bureau-portrait bureau-portrait--samira">
+          <img src="img/samira.jpeg" width="947" height="2048" alt="Portrait de Samira IKHELEF" loading="lazy" decoding="async">
+        </div>
+        <div class="bureau-content">
+          <h3 class="bureau-name">Samira IKHELEF</h3>
+          <p class="bureau-profession">Aide-soignante</p>
+          <p class="bureau-role">Trésorière et chargée des subventions et des partenariats</p>
+          <p class="bureau-mission">Elle suit les comptes et les budgets, recherche des partenaires et prépare les dossiers de subventions.</p>
+        </div>
+      </li>
+      <li class="bureau-card">
+        <div class="bureau-portrait bureau-portrait--anissa">
+          <img src="img/anissa.jpeg" width="656" height="991" alt="Portrait d’Anissa Ikhlef" loading="lazy" decoding="async">
+        </div>
+        <div class="bureau-content">
+          <h3 class="bureau-name">Anissa Ikhlef</h3>
+          <p class="bureau-profession">Ingénieure</p>
+          <p class="bureau-role">Secrétaire générale et chargée de l’accompagnement des projets</p>
+          <p class="bureau-mission">Elle organise les réunions, rédige les procès-verbaux et aide les porteuses de projets à trouver des marraines et des professionnelles.</p>
+        </div>
+      </li>
+      <li class="bureau-card">
+        <div class="bureau-portrait bureau-portrait--initiales" aria-hidden="true"><span><svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true"><circle cx="60" cy="40" r="18" fill="currentColor" opacity=".28"/><path d="M25 100c1-24 13-38 35-38s34 14 35 38" fill="currentColor" opacity=".28"/><circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="1" opacity=".25"/></svg></span></div>
+        <div class="bureau-content">
+          <h3 class="bureau-name">Anais AIT BENAMARA</h3>
+          <p class="bureau-profession">Cheffe de projet marketing et communication</p>
+          <p class="bureau-role">Communication, presse, événements et ateliers</p>
+          <p class="bureau-mission">Elle fait connaître l’association, développe les relations avec les médias et prépare les rencontres et les ateliers.</p>
+        </div>
+      </li>
+      <li class="bureau-card">
+        <div class="bureau-portrait bureau-portrait--initiales" aria-hidden="true"><span><svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true"><circle cx="60" cy="40" r="18" fill="currentColor" opacity=".28"/><path d="M25 100c1-24 13-38 35-38s34 14 35 38" fill="currentColor" opacity=".28"/><circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="1" opacity=".25"/></svg></span></div>
+        <div class="bureau-content">
+          <h3 class="bureau-name">Sabrina Bouizgarene</h3>
+          <p class="bureau-profession">Enseignante en petite enfance</p>
+          <p class="bureau-role">Accueil, écoute et appui à la gestion</p>
+          <p class="bureau-mission">Elle accueille et écoute les femmes, les oriente vers les bons interlocuteurs et apporte son appui à la gestion quotidienne.</p>
+        </div>
+      </li>
+    </ul>
+    <p class="bureau-invitation">Vous souhaitez contribuer à nos actions ? <a href="#rejoindre">Rejoignez-nous.</a></p>
+  </div>
+</section>
+
+<style>
 .join{position:relative;background-color:var(--plum);background-image:var(--tex);color:#fff}
 .join::before{content:'';position:absolute;left:0;right:0;top:10px;height:14px;background:url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2736%27 height=%2714%27%3E%3Cpath d=%27M0 11 9 3 18 11 27 3 36 11%27 fill=%27none%27 stroke=%27%23e9b8c7%27 stroke-width=%272%27 stroke-dasharray=%272.4 2%27/%3E%3C/svg%3E') repeat-x 0 50%;opacity:.55}
 .jhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
@@ -249,7 +339,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6
 <dt>Contact</dt><dd><a href='mailto:femmeberbere1@gmail.com'>femmeberbere1@gmail.com</a></dd>
 <dt>Hébergement</dt><dd>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis</dd>
 <dt>Données</dt><dd>Ce site ne dépose aucun cookie et ne mesure pas l'audience. Les polices de caractères sont chargées depuis le service jsDelivr. Les formulaires sont transmis par le service Web3Forms jusqu'à la boîte mail de l'association. Vos réponses servent uniquement à vous répondre et à organiser ses activités.</dd>
-<dt>Photos</dt><dd>Images d'illustration, sauf le portrait de la présidente.</dd>
+<dt>Photos</dt><dd>Images d'illustration, sauf les portraits des membres du bureau.</dd>
 </dl></div>
 </div></div>
 <div class='ded'><img class='ded-img' src='img/bijou-895.webp' width='895' height='560' alt='' loading='lazy' decoding='async'><div class='band'><div class='wrap'><div class='ded-in'><svg aria-hidden='true'><use href='#ic'/></svg><p class='ded-t serif'>En mémoire de Zaina Khatir, épouse Ighil</p><p>Femmes Berbères a été pensée par Zaina Khatir, épouse Ighil, la mère de sa fondatrice. C'est en sa mémoire que l'association est créée.</p></div></div></div></div>
