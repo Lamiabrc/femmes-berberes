@@ -174,11 +174,14 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6
 .bureau-portrait{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--blush);border-bottom:1px solid var(--line)}
 .bureau-portrait>img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .bureau-portrait--lamia>img{object-position:50% 28%}
-.bureau-portrait--anissa>img{object-position:50% 0}
+.bureau-portrait--anissa>img{object-position:50% 0;transform:rotate(3deg) scale(1.04);transform-origin:50% 38%}
 
 
+.bureau-portrait--anais{background:linear-gradient(145deg,#203653,#3d567d)}
+.bureau-portrait--anais>img{position:absolute;width:160%;height:auto;max-width:none;left:-35.4%;top:-59.9%;object-fit:initial;transform:rotate(18deg);transform-origin:53.4% 44.5%;clip-path:url(#anais-cutout-v1)}
+.bureau-portrait>img{filter:url(#bureau-clarity-v1)}
 .bureau-portrait--sabrina{background:linear-gradient(145deg,#203653,#3d567d)}
-.bureau-portrait--sabrina>img{position:absolute;width:180%;height:auto;max-width:none;left:-73%;top:-6%;object-fit:initial;transform:rotate(-22deg);transform-origin:68.4% 32.2%;clip-path:url(#sabrina-cutout-v3)}
+.bureau-portrait--sabrina>img{position:absolute;width:170%;height:auto;max-width:none;left:-72.4%;top:-4.8%;object-fit:initial;transform:rotate(-47deg);transform-origin:72% 28.5%;clip-path:url(#sabrina-cutout-v3)}
 .bureau-portrait--initiales{display:grid;place-items:center;background:linear-gradient(145deg,#203653,#3d567d);color:#eacbd5}
 .bureau-portrait--initiales span{display:grid;place-items:center;width:108px;aspect-ratio:1;border:1px solid var(--stitch);border-radius:50%;font-family:'Cormorant Garamond',Garamond,'Palatino Linotype',Palatino,Georgia,serif;font-size:42px;font-weight:600;letter-spacing:.04em}
 .bureau-content{padding:21px 18px 23px}
@@ -194,6 +197,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6
 @media(max-width:520px){.bureau-portrait--initiales{aspect-ratio:3/1}.bureau-portrait--initiales span{width:72px;font-size:30px}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="sabrina-cutout-v3" clipPathUnits="objectBoundingBox"><path d="M 0.00000 0.38438 C 0.02735 0.36328 0.06068 0.36172 0.09487 0.36797 C 0.15043 0.36172 0.19145 0.33672 0.24274 0.30078 C 0.33333 0.23438 0.37179 0.17031 0.46581 0.11250 C 0.56838 0.05469 0.66239 0.03125 0.75470 0.03125 C 0.83333 0.03125 0.89060 0.06641 0.91453 0.12891 C 0.94017 0.21094 0.85470 0.34375 0.82479 0.42578 C 0.78462 0.51172 0.74188 0.59375 0.72650 0.67188 C 0.78291 0.69375 0.81197 0.71094 0.82137 0.74219 C 0.83846 0.82031 0.84957 0.91641 0.88291 1.00000 L 0.00000 1.00000 Z"/></clipPath></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="anais-cutout-v1" clipPathUnits="objectBoundingBox"><path d="M 0.00000 0.84668 C 0.01736 0.79688 0.03385 0.74951 0.07205 0.71191 C 0.09635 0.67480 0.13628 0.64160 0.19184 0.62939 C 0.23698 0.58594 0.22483 0.53125 0.26042 0.47754 C 0.28559 0.43457 0.29340 0.38428 0.32813 0.35156 C 0.35764 0.31934 0.42101 0.30078 0.50260 0.29639 C 0.57726 0.28711 0.65278 0.30225 0.70486 0.33545 C 0.76997 0.37549 0.79253 0.43164 0.80903 0.48242 C 0.82465 0.53369 0.82205 0.58398 0.83247 0.63672 C 0.90538 0.64453 0.94965 0.65771 1.00000 0.67676 L 1.00000 1.00000 L 0.00000 1.00000 Z"/></clipPath><filter id="bureau-clarity-v1" color-interpolation-filters="sRGB"><feConvolveMatrix order="3" kernelMatrix="0 -.07 0 -.07 1.28 -.07 0 -.07 0" divisor="1" edgeMode="duplicate" preserveAlpha="true"/></filter></defs></svg>
 <section class="band bureau" id="bureau" aria-labelledby="t-bureau">
   <div class="wrap">
     <div class="bureau-intro">
@@ -235,7 +239,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6
         </div>
       </li>
       <li class="bureau-card">
-        <div class="bureau-portrait bureau-portrait--initiales" aria-hidden="true"><span><svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true"><circle cx="60" cy="40" r="18" fill="currentColor" opacity=".28"/><path d="M25 100c1-24 13-38 35-38s34 14 35 38" fill="currentColor" opacity=".28"/><circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="1" opacity=".25"/></svg></span></div>
+        <div class="bureau-portrait bureau-portrait--anais"><img src="img/anais-original-v1.png" width="1152" height="2048" alt="Portrait d’Anais AIT BENAMARA" loading="lazy" decoding="async"></div>
         <div class="bureau-content">
           <h3 class="bureau-name">Anais AIT BENAMARA</h3>
           <p class="bureau-profession">Cheffe de projet marketing et communication</p>
